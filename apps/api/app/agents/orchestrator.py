@@ -131,7 +131,7 @@ def respond(db, uid, state, message, *, provider_transport=None, local_only=Fals
         if last["tool"] == "search_jobs":
             rows = last["result"]
             notice = (
-                f"Found {len(rows)} results. First: {rows[0]['job']['title']} at {rows[0]['job']['company']} ({rows[0]['eligibility']})."
+                f"Found {len(rows)} matching {'role' if len(rows) == 1 else 'roles'}."
                 if rows
                 else "No matching jobs were found."
             )

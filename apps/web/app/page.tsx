@@ -503,9 +503,6 @@ export default function Home() {
                             </span>
                           ))}
                       </div>
-                      <p className="fine">
-                        Tools invoked: {chat.tools.join(" · ") || "None"}
-                      </p>
                       <details>
                         <summary>See supporting details</summary>
                         <EvidenceValue value={chat.evidence} />
